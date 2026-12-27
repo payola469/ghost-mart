@@ -26,4 +26,4 @@
 ## ที่มา
 
 - [GotoKnow: นางมโนราห์ ตำนานแห่งกินรี](https://www.gotoknow.org/posts/233832)
-- [Wikipedia: Kinnara](https://en.Wikipedia.com/wiki/Kinnara)
+- [Wikipedia: Kinnara](https://en.wikipedia.org/wiki/Kinnara)

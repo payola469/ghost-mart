@@ -27,4 +27,4 @@
 
 - [Wikipedia: Ox-Head and Horse-Face](https://en.wikipedia.org/wiki/Ox-Head_and_Horse-Face)
 - [Localiiz: Ox-head and Horse-face](https://www.localiiz.com/post/culture-local-stories-chinese-mythology-101-ox-head-horse-face)
-- [Wikipedia: Yanluo Wang (ฉากไซอิ๋ว)](https://Www.Wikipedia.org/wiki/Yanluo_Wang)
+- [Wikipedia: Yanluo Wang (ฉากไซอิ๋ว)](https://en.wikipedia.org/wiki/Yanluo_Wang)
