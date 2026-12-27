@@ -25,4 +25,5 @@
 
 ## ที่มา
 
-เป็นความรู้ทั่วไป ยังไม่ได้ค้นแหล่งอ้างอิงมายืนยัน
+- [The Psychologist (BPS): The naturalness of weird beliefs](https://www.bps.org.uk/psychologist/naturalness-weird-beliefs)
+- [Willard & Russell-Wilks 2025 (งานที่ค้านแนวคิดนี้)](https://www.tandfonline.com/doi/full/10.1080/2153599X.2025.2584792)

@@ -25,4 +25,5 @@
 
 ## ที่มา
 
-เป็นความรู้ทั่วไป ยังไม่ได้ค้นแหล่งอ้างอิงมายืนยัน
+- [Gauchou และคณะ 2012 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/22377138/)
+- [Big Think: เรื่องปิดตาแล้วคำตอบมั่ว](https://bigthink.com/culture-religion/this-bizarre-effect-gives-the-ouija-board-its-mysterious-power/)

@@ -25,4 +25,5 @@
 
 ## ที่มา
 
-เป็นความรู้ทั่วไป ยังไม่ได้ค้นแหล่งอ้างอิงมายืนยัน
+- [The Met: Medusa in Ancient Greek Art](https://www.metmuseum.org/ko/essays/medusa-in-ancient-greek-art)
+- [World History Encyclopedia: Medusa](https://www.worldhistory.org/Medusa/)

@@ -25,4 +25,5 @@
 
 ## ที่มา
 
-เป็นความรู้ทั่วไป ยังไม่ได้ค้นแหล่งอ้างอิงมายืนยัน
+- [National Geographic: jack-o’-lanterns](https://www.nationalgeographic.com/history/article/the-twisted-transatlantic-tale-of-american-jack-o-lanterns)
+- [Irish Times: Jack-o’-lantern](https://www.irishtimes.com/life-and-style/abroad/the-story-of-jack-o-lantern-if-you-knew-the-sufferings-of-that-forsaken-craythur-1.4065773)

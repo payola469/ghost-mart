@@ -25,4 +25,5 @@
 
 ## ที่มา
 
-เป็นความรู้ทั่วไป ยังไม่ได้ค้นแหล่งอ้างอิงมายืนยัน
+- [Yuki-Onna ฉบับ Lafcadio Hearn](https://public.wsu.edu/~converse/ghoststory.html)
+- [Project Gutenberg: Kwaidan](https://www.gutenberg.org/ebooks/1210)

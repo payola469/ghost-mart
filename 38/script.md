@@ -25,4 +25,5 @@
 
 ## ที่มา
 
-เป็นความรู้ทั่วไป ยังไม่ได้ค้นแหล่งอ้างอิงมายืนยัน
+- [PBS NOVA: The Beast of Loch Ness](https://www.pbs.org/wgbh/nova/lochness/legend3.html)
+- [Science Museum Group](https://collection.sciencemuseumgroup.org.uk/objects/co8871645/photograph-of-the-loch-ness-monster)

@@ -26,4 +26,5 @@
 
 ## ที่มา
 
-เป็นความรู้ทั่วไป ยังไม่ได้ค้นแหล่งอ้างอิงมายืนยัน
+- [Cleveland Clinic: Sleep paralysis](https://my.clevelandclinic.org/health/diseases/21974-sleep-paralysis)
+- [MedlinePlus: Sleep paralysis](https://medlineplus.gov/ency/article/000801.htm)

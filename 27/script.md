@@ -25,4 +25,5 @@
 
 ## ที่มา
 
-เป็นความรู้ทั่วไป ยังไม่ได้ค้นแหล่งอ้างอิงมายืนยัน
+- [The World of Chinese: Nian](https://www.theworldofchinese.com/post/nian-the-story-of-a-monster/)
+- [Wikipedia: Nian](https://en.wikipedia.org/wiki/Nian)

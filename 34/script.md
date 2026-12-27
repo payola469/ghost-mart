@@ -25,4 +25,5 @@
 
 ## ที่มา
 
-เป็นความรู้ทั่วไป ยังไม่ได้ค้นแหล่งอ้างอิงมายืนยัน
+- [Nippon.com: Hanako](https://www.nippon.com/en/articles/-/16280)
+- [Wikipedia: Hanako-san](https://en.wikipedia.org/wiki/Hanako-san)
