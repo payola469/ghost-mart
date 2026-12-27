@@ -1,0 +1,24 @@
+// อุปกรณ์ประกอบฉาก
+let _c=0;const rnd=i=>{const v=S(i*127.1)*43758.5;return v-Math.floor(v)};
+const pic=(x,y,w,h,f,inner,k=1,r=0)=>{if(k<=0)return'';const id='c'+(_c++%400);return G(x,y,k,r,`<clipPath id="${id}"><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx=30 /></clipPath><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx=30 fill="${f}"/><g clip-path="url(#${id})">${inner}</g><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx=30 fill=none ${st(13)}/>`)};
+const mark=(ok,x,y,k,s=1)=>k<=0?'':G(x,y,k*s,0,`<circle r=50 fill="${ok?MINT:RED}" ${st(11)}/><path d="${ok?'M-24 2L-6 22L26 -18':'M-20 -20L20 20M20 -20L-20 20'}" fill=none stroke="#fff" stroke-width=15 />`);
+const ARW=(x1,y1,x2,y2,k,c=K,b=0)=>{if(k<=0)return'';const mx=(x1+x2)/2+b,my=(y1+y2)/2-Math.abs(b),X=u=>(1-u)**2*x1+2*u*(1-u)*mx+u*u*x2,Z=u=>(1-u)**2*y1+2*u*(1-u)*my+u*u*y2;let d=`M${x1} ${y1}`;for(let i=1;i<=12;i++)d+=`L${F(X(k*i/12))} ${F(Z(k*i/12))}`;const a=Math.atan2(Z(k)-Z(k-.06),X(k)-X(k-.06))*180/Math.PI;return`<path d="${d}" fill=none stroke="${c}" stroke-width=15 /><path d="M-30 -26L4 0L-30 26" transform="translate(${F(X(k))} ${F(Z(k))}) rotate(${F(a)})" fill=none stroke="${c}" stroke-width=15 />`};
+const cake=()=>P('M-110 60V-20Q-110 -50 0 -50T110 -20V60Z','#ffe0b8')+P('M-110 -10Q-110 -56 0 -56T110 -10Q90 26 70 0Q46 34 20 6Q-10 40 -36 8Q-64 34 -84 4Q-104 20 -110 -10Z','#ff8fb0')+O(0,-72,22,22,RED,10)+`<path d="M4 -92q8 -24 26 -26" fill=none ${st(8)}/><rect x=-150 y=58 width=300 height=24 rx=12 fill="#fff" ${st(11)}/>`;
+const fishdish=()=>P('M-96 0Q-30 -66 50 -14L104 -52V52L50 14Q-30 66 -96 0Z','#8fc7ff')+O(-54,-8,8,8,K,0)+`<path d="M-20 -30V30M6 -30V30" ${st(7)}/><rect x=-150 y=52 width=300 height=24 rx=12 fill="#fff" ${st(11)}/>`;
+const steam=(t,x=0,y=-90)=>[-40,0,40].map((d,i)=>`<path d="M${x+d} ${F(y-((t*40+i*13)%26))}q-14 -18 0 -36t0 -36" fill=none stroke="#fff" stroke-width=11 />`).join('');
+const shrimp=(c='#ff8a5c')=>P('M-70 -30Q-10 -80 50 -36Q86 10 40 58Q20 70 4 56Q30 20 6 0Q-30 -10 -70 -30Z',c)+`<path d="M-66 -34Q-110 -60 -130 -40M-66 -34Q-104 -84 -122 -80M20 -48L10 -8M50 -30L26 6M58 4L30 24" fill=none ${st(7)}/>`+O(-40,-34,7,7,K,0);
+const egg=(c='#fff3dc')=>P('M-60 20C-60 -40 -30 -84 0 -84S60 -40 60 20S30 72 0 72S-60 64 -60 20Z',c);
+const leaf=(c='#4fbf6a')=>P('M-120 60Q-110 -80 120 -90Q130 60 -20 80Q-80 86 -120 60Z',c)+`<path d="M-150 90Q-40 20 80 -56" fill=none ${st(8)}/>`;
+const heart=(c=RED)=>P('M0 70C-110 0 -90 -80 -40 -80Q-8 -78 0 -46Q8 -78 40 -80C90 -80 110 0 0 70Z',c);
+const cube=(c='#8a5a34')=>P('M-60 -30L0 -62L60 -30L0 2Z',mixc(c,'#ffffff',.28),10)+P('M-60 -30V40L0 74V2Z',c,10)+P('M60 -30V40L0 74V2Z',mixc(c,'#000000',.22),10);
+const flag=(t,c,wv,s=1)=>{let d='M0 -130';const n=10,A=wv?26:3;for(let i=0;i<=n;i++)d+=`L${i*20} ${F(-130+S(i*.7-t*(wv?11:1))*A*i/n)}`;for(let i=n;i>=0;i--)d+=`L${i*20} ${F(0+S(i*.7-t*(wv?11:1))*A*i/n)}`;return`<path d="M0 -150V160" ${st(20)}/>`+P(d+'Z',c)};
+const bulb=on=>`<rect x=-26 y=-96 width=52 height=44 fill="#c9ced8" ${st(10)}/>`+P('M-30 -54H30Q70 -20 60 26Q40 74 0 74T-60 26Q-70 -20 -30 -54Z',on?'#ffe98a':'#9aa0b5')+(on?`<path d="M-100 20H-130M100 20H130M-70 90L-92 112M70 90L92 112M0 110V142" stroke="${Y}" stroke-width=14 />`:'');
+const vert=(w,h,c='#fff')=>P(`M${-w/2} ${-h/2}Q0 ${-h/2-h*.16} ${w/2} ${-h/2}Q${w*.36} 0 ${w/2} ${h/2}Q0 ${h/2+h*.16} ${-w/2} ${h/2}Q${-w*.36} 0 ${-w/2} ${-h/2}Z`,c,10)+`<path d="M${w*.42} ${-h*.1}L${w*.8} ${h*.08}L${w*.42} ${h*.2}" fill="${c}" ${st(9)}/>`;
+const cal=(top,n,c=RED)=>`<rect x=-130 y=-150 width=260 height=300 rx=26 fill="#fff" ${st(12)}/><path d="M-130 -70V-124Q-130 -150 -104 -150H104Q130 -150 130 -124V-70Z" fill="${c}" ${st(12)}/><path d="M-66 -176V-124M66 -176V-124" ${st(16)}/>`+T(top,0,-92,46,'#fff')+T(n,0,78,String(n).length>2?96:140);
+const lens=(x,y,s,inner,f='#fff')=>G(x,y,s,0,`<path d="M100 100L190 190" ${st(54)}/><path d="M100 100L190 190" stroke="#c98a52" stroke-width=30 />`)+pic2(x,y,140*s,f,inner);
+const pic2=(x,y,r,f,inner)=>{const id='d'+(_c++%400);return G(x,y,1,0,`<clipPath id="${id}"><circle r="${F(r)}"/></clipPath><circle r="${F(r)}" fill="${f}"/><g clip-path="url(#${id})">${inner}</g><circle r="${F(r)}" fill=none ${st(15)}/>`)};
+const tree=(x,h)=>`<path d="M${x} 480V${480+h}" ${st(110)} stroke-linecap="butt" /><path d="M${x} 480V${480+h}" stroke="#a8703a" stroke-width=88 stroke-linecap=butt />`;
+const Tk=(x,y,w,h,t,inner,c)=>water(x,y,w,h,t,c)+inner+glass(x,y,w,h);
+const moth=t=>`<g transform="scale(${F(.7+.3*Math.abs(S(t*14)))} 1)">`+P('M4 0Q50 -60 70 -10Q60 30 4 12ZM-4 0Q-50 -60 -70 -10Q-60 30 -4 12Z','#d8c3a0',8)+'</g>'+P('M-9 -16Q-10 40 0 42T9 -16Z','#8a6240',7);
+const q3=(u,a,t)=>u>a?[[-250,-60,0],[250,-80,1],[210,90,2]].map(([x,y,i])=>G(x,y,pop(u,a+i*.15),S(t*4+i)*12,T('?',0,40,120,RED))).join(''):'';
+const neckpic=(n,w,h,g,k,c)=>[...Array(n)].map((_,i)=>G(0,(i-(n-1)/2)*(h+g),pop(k,i*.12),0,vert(w,h,c))).join('');
