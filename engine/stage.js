@@ -20,7 +20,7 @@ function draw(t){let n=SC.findIndex(s=>t<s.b);if(n<0)n=SC.length-1;const X=SC[n]
   if(!FRONT[id]){if(g.k)y-=Math.abs(S(cl((u-g.at)/.3)*Math.PI))*34;if(g.q.hop)y-=Math.abs(S(t*7))*26}if(!v&&u<(c.i||0))continue;put(id,G(x,y,s1,FRONT[id]?0:S(t*2+x)*1.2,STAFF[id](t,g.q)))}
  s+=(X.back?X.back(u,t,D):'')+ch+desk(t)+cf+(X.front?X.front(u,t,D):'');
  let o='';for(let i=0;i<6;i++)o+=`<path d="M${i*180} -10H${i*180+180}V74Q${i*180+90} 150 ${i*180} 74Z" fill="${i%2?'#4b3aa6':'#33277a'}" ${st(10)}/>`+(i%2?`<path d="M${i*180+104} 24a30 30 0 1 0 14 48a36 36 0 0 1 -14 -48Z" fill="${Y}" ${st(6)}/>`:[[44,40],[122,30],[90,78]].map(([x,y],j)=>`<path d="M0 -13L4 -4L13 0L4 4L0 13L-4 4L-13 0L-4 -4Z" transform="translate(${i*180+x} ${y}) scale(${F(.9+.35*S(t*3+i+j*2))})" fill="#fff"/>`).join(''));
- o+=`<g opacity=.75>${T('มินิมาร์ตตีสาม',540,186,32,K,'middle','P',700)}</g>`;const[l1,l2]=X.h,k=n?pop(u,0,.35):1,k2=n?pop(u,.1,.35):1,z2=Math.min(92,92*880/W(l2,92)),z1=Math.min(74,74*900/W(l1,74)),w=W(l2,z2)+64;
+ o+=`<g opacity=.75>${T('มินิมาร์ตตีสาม',540,186,32,K,'middle','P',700)}</g>`;const[l1,l2]=X.h,k=n?pop(u,0,.35):1,k2=n?pop(u,.1,.35):1,z2=Math.min(92,92*830/W(l2,92)),z1=Math.min(74,74*900/W(l1,74)),w=W(l2,z2)+64;
  o+=G(540,258,mix(.7,1,k),0,T(l1,0,26,z1),n?cl(u/.1):1)+G(540,384,mix(.6,1,k2),mix(-5,-1.5,k2),`<rect data-b="หัวเรื่อง" x="${-w/2}" y=-70 width="${w}" height=140 rx=30 fill="${K}"/>`+T(l2,0,z2*.34,z2,'#fff'),n?cl((u-.1)/.1):1);
  document.getElementById('s').innerHTML=`<g transform="translate(${F(dx)} 0)">${s}</g>`+o}
 function check(t){draw(t);const o=[],R=[...document.querySelectorAll('[data-b]')].map(e=>[e.dataset.b,e.getBoundingClientRect()]);const X=SC.find(s=>t<s.b);if(W(X.h[0],74)>980)o.push('หัวบรรทัดแรกยาว');
