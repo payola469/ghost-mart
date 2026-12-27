@@ -11,7 +11,7 @@ with sync_playwright() as p:
     g = p.chromium.launch().new_page(viewport=dict(width=1080, height=1920)); g.on('pageerror', lambda e: print('JS', e)); cdp = g.context.new_cdp_session(g)
     for n in map(int, sys.argv[2:]):
         d = f'{R}/{n:02d}'; f = f'{H}/.tmp{n}_{os.getpid()}.html'
-        open(f, 'w').write(f'<!doctype html><meta charset=utf-8><style>{CSS}*{{margin:0}}body{{width:1080px;height:1920px;overflow:hidden}}</style><svg id=s width=1080 height=1920 viewBox="0 0 1080 1920" stroke-linecap=round stroke-linejoin=round style="display:block"></svg><script>{js(H+"/base.js", H+"/cast.js", H+"/stage.js", H+"/props.js", H+"/guests.js", H+"/kit.js", d+"/episode.js")}</script>')
+        open(f, 'w').write(f'<!doctype html><meta charset=utf-8><style>{CSS}*{{margin:0}}body{{width:1080px;height:1920px;overflow:hidden}}</style><svg id=s width=1080 height=1920 viewBox="0 0 1080 1920" stroke-linecap=round stroke-linejoin=round style="display:block"></svg><script>{js(H+"/base.js", H+"/cast.js", H+"/stage.js", H+"/props.js", H+"/guests.js", H+"/kit.js")};var EP=(()=>{{{js(d+"/episode.js")};return EP}})()</script>')
         g.goto('file://' + f); g.evaluate('Promise.all([...document.fonts].map(f=>f.load()))')
         E = g.evaluate('({n:EP.n,file:EP.file,title:EP.title,cap:EP.cap,tags:EP.tags,src:EP.src,note:EP.note||"",vo:EP.scenes.map(s=>s.vo)})'); D = [dur(v) for v in E['vo']]; g.evaluate(f'window.DUR={D};setup()')
         T = [round(sum(D[:i]), 1) for i in range(len(D) + 1)]; print(n, 'รวม', T[-1], D)

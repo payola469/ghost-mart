@@ -2,7 +2,7 @@
 const pop=(u,a,d=.38)=>bk(p(u,a,d)),RED='#e5352b',MINT='#2fbe78';
 const B=(s,x,y,z,u=9,a=0,o={})=>{const k=pop(u,a);if(k<=0)return'';const ls=[].concat(s),w=Math.max(...ls.map(v=>W(v,z)))+z*1.1,h=ls.length*z*1.42+z*.5;
  return G(x,y,.6+.4*k,o.r||0,(o.tail?`<path d="M${o.tail[0]-34} ${h/2*Math.sign(o.tail[1])-8*Math.sign(o.tail[1])}L${o.tail[0]+(o.tail[2]||0)} ${o.tail[1]}L${o.tail[0]+34} ${h/2*Math.sign(o.tail[1])-8*Math.sign(o.tail[1])}" fill="${o.bg||'#fff'}" ${st(10)}/>`:'')+`<rect data-b="${ls.join('/')}" x="${F(-w/2)}" y="${F(-h/2)}" width="${F(w)}" height="${F(h)}" rx="${F(z*.6)}" fill="${o.bg||'#fff'}" ${st(10)}/>`+(o.tail?`<rect x="${o.tail[0]-26}" y="${o.tail[1]>0?h/2-14:-h/2+5}" width=52 height=10 fill="${o.bg||'#fff'}"/>`:'')+ls.map((v,i)=>T(v,0,F(-h/2+z*.25+z*1.42*(i+.76)),z,o.fg||K)).join(''),cl((u-a)/.1))};
-const STAFF={bill:bill,tum:tum,sing:sing,chae:chae},FRONT={bill:1};
+const STAFF={bill:bill,sing:sing,chae:chae},FRONT={bill:1};
 function wall(c,t){let s=`<rect x=-100 y=-100 width=1280 height=2120 fill="${c}"/><g ${st(8)} opacity=.13 fill=none>`;
  for(let r=0;r<4;r++){const y=640+r*170;s+=`<path d="M50 ${y}H1030M50 ${y+22}H1030"/>`;for(let i=0;i<9;i++){const x=78+i*108,k=(i*3+r*5)%5;s+=k==0?`<path d="M${x} ${y}V${y-70}q8 -18 18 -22v-22h24v22q12 6 18 22V${y}"/>`:k==1?`<rect x=${x} y=${y-84} width=66 height=84 rx=8 /><path d="M${x} ${y-56}h66"/>`:k==2?`<path d="M${x} ${y}l-6 -88h74l-6 88Z"/><path d="M${x+4} ${y-60}h54"/>`:k==3?`<rect x=${x} y=${y-60} width=60 height=60 rx=22 />`:''}}
  return s+'</g>'}
